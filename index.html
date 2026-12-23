@@ -1320,6 +1320,14 @@ h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;}
 .islands-link a{display:inline-flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:0.9rem;font-weight:600;color:var(--navy);text-decoration:none;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg-card);transition:border-color .2s ease;}
 .islands-link a:hover{border-color:var(--brass);}
 .islands-link a span[aria-hidden]{color:var(--brass);}
+.ai-feature{display:flex;align-items:center;gap:20px;margin:0 0 28px;padding:16px;background:var(--bg-card);border:1px solid var(--line);border-left:4px solid var(--brass);border-radius:14px;text-decoration:none;color:inherit;transition:border-color .2s ease;}
+.ai-feature:hover{border-color:var(--brass);}
+.ai-feature img{width:180px;height:auto;aspect-ratio:1280/770;object-fit:cover;border-radius:8px;flex:none;}
+.ai-feature__kicker{display:block;font-family:'Inter',sans-serif;font-size:0.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--brass);margin-bottom:4px;}
+.ai-feature__title{display:block;font-family:'Fraunces',serif;font-size:1.25rem;color:var(--navy);margin-bottom:4px;}
+.ai-feature__text{display:block;font-size:0.92rem;color:var(--ink-soft);line-height:1.5;}
+.ai-feature__cta{display:inline-block;margin-top:8px;font-family:'Inter',sans-serif;font-size:0.88rem;font-weight:600;color:var(--navy);}
+@media(max-width:640px){.ai-feature{flex-direction:column;align-items:stretch;}.ai-feature img{width:100%;}}
 </style>
 </head>
 <body>
@@ -1630,6 +1638,17 @@ h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;}
     <section class="section reveal" id="projects">
       <div class="dept"><span class="dept-label"><svg class="icon" viewBox="0 0 18 18"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="10" y="2" width="6" height="6" rx="1"/><rect x="2" y="10" width="6" height="6" rx="1"/><rect x="10" y="10" width="6" height="6" rx="1"/></svg><span data-i18n="en">Academic Projects</span><span data-i18n="de" hidden>Akademische Projekte</span> <span>004</span></span></div>
       <p class="islands-link"><a href="islands.html"><span aria-hidden="true">◐</span><span data-i18n="en">Explore my projects as 3D islands →</span><span data-i18n="de" hidden>Meine Projekte als 3D-Inseln erkunden →</span></a></p>
+
+      <a class="ai-feature" href="ai-projects.html">
+        <img width="1280" height="770" src="images/ai/crescendo-island-cover.jpg" alt="Crescendo Island, a 3D study and music game" loading="lazy">
+        <span>
+          <span class="ai-feature__kicker" data-i18n="en">New · AI &amp; Digital Creation</span><span class="ai-feature__kicker" data-i18n="de" hidden>Neu · KI &amp; digitale Gestaltung</span>
+          <span class="ai-feature__title">Crescendo Island</span>
+          <span class="ai-feature__text" data-i18n="en">My solo final project for an AI course: a cozy 3D study world with AI-composed music, AI characters and a focus timer. Plus an AI chatbot and art made with generative AI.</span>
+          <span class="ai-feature__text" data-i18n="de" hidden>Mein Einzel-Abschlussprojekt in einem KI-Kurs: eine gemütliche 3D-Lernwelt mit KI-komponierter Musik, KI-Figuren und Fokus-Timer. Dazu ein KI-Chatbot und Kunst mit generativer KI.</span>
+          <span class="ai-feature__cta" data-i18n="en">See my AI projects →</span><span class="ai-feature__cta" data-i18n="de" hidden>Zu meinen KI-Projekten →</span>
+        </span>
+      </a>
 
       <div class="cluster" data-accent="strategy">
         <button class="cluster__toggle" type="button" aria-expanded="false">
@@ -2056,7 +2075,7 @@ h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;}
           <div class="cap-sub"><span data-i18n="en">Technical skills</span><span data-i18n="de" hidden>Technische Kenntnisse</span></div>
           <div class="tech-list">
             <div class="tech-row"><span>Canva</span><span class="dots"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span></span></div>
-            <div class="tech-row"><span><span data-i18n="en">AI tools (ChatGPT, Claude, Gemini, Perplexity)</span><span data-i18n="de" hidden>KI-Tools (ChatGPT, Claude, Gemini, Perplexity)</span></span><span class="dots"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span></div>
+            <div class="tech-row"><span><span data-i18n="en">AI tools (ChatGPT, Claude, Gemini, Perplexity, n8n)</span><span data-i18n="de" hidden>KI-Tools (ChatGPT, Claude, Gemini, Perplexity, n8n)</span></span><span class="dots"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span></div>
             <div class="tech-row"><span>Tableau</span><span class="dots"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span></div>
             <div class="tech-row"><span>MS Word</span><span class="dots"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span></div>
             <div class="tech-row"><span>MS PowerPoint</span><span class="dots"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></span></div>
@@ -2137,8 +2156,8 @@ h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;}
         <div class="signoff">
           <div class="sig">Elsa Fan</div>
           <div class="loc">
-            <span data-i18n="en">Pforzheim · Updated October 2026</span>
-            <span data-i18n="de" hidden>Pforzheim · Aktualisiert im Oktober 2026</span>
+            <span data-i18n="en">Pforzheim · Updated December 2026</span>
+            <span data-i18n="de" hidden>Pforzheim · Aktualisiert im Dezember 2026</span>
           </div>
         </div>
       </div>
